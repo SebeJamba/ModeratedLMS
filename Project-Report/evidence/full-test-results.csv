@@ -1,0 +1,46 @@
+﻿No,Recorded case,MSVC,GCC
+1,UT01 factory creates all four polymorphic roles,Pass,Pass
+2,UT02 unknown role is rejected,Pass,Pass
+3,UT03 password round trip and rejection,Pass,Pass
+4,IT01 schema creation is repeatable and foreign keys are enabled,Pass,Pass
+5,IT02 username and role constraints reject invalid records,Pass,Pass
+6,IT03 invalid foreign key rejected,Pass,Pass
+7,IT04 data survives database reopening,Pass,Pass
+8,ST01 student submits existing assignment,Pass,Pass
+9,ST02 lecturer records mark,Pass,Pass
+10,ST03 administrator creates a valid user,Pass,Pass
+11,ST04 all role menus can log out,Pass,Pass
+12,QA01 moderation copies temporary mark strings safely,Pass,Pass
+13,MT01 FR12 class extension affects every enrolled student,Pass,Pass
+14,MT02 longer individual extension is preserved,Pass,Pass
+15,MT03 new enrolment inherits durable class deadline,Pass,Pass
+16,MT04 unauthorised class change rejected without mutation,Pass,Pass
+17,MT05 equal earlier and invalid dates rejected,Pass,Pass
+18,MT06 class update rolls back on a database error,Pass,Pass
+19,MT07 student list shows effective deadline,Pass,Pass
+20,MT08 lecturer menu performs class extension,Pass,Pass
+21,MT09 migration is repeatable and leaves submission data intact,Pass,Pass
+22,MT10 unknown assignment and unenrolled individual rejected,Pass,Pass
+23,MT11 base and individual deadline boundaries,Pass,Pass
+24,RG01 complete workflow hides mark and feedback until separate release,Pass,Pass
+25,RG02 penalty boundaries use available maximum and partial days,Pass,Pass
+26,RG03 clock controlled submission and replacement boundaries,Pass,Pass
+27,RG04 class and individual extensions drive submission and penalty rules,Pass,Pass
+28,RG05 role and department restrictions enforced in assessment operations,Pass,Pass
+29,RG06 grade and audit roll back together on storage failure,Pass,Pass
+30,RG07 audit rows are immutable and identify every modification,Pass,Pass
+31,RG08 invalid input unknown targets and closed streams do not crash or loop,Pass,Pass
+32,RG09 PBKDF2 matches independently computed SHA256 reference,Pass,Pass
+33,RG10 late initial work is accepted with real late status,Pass,Pass
+34,RG11 additive migration preserves duplicates as inactive historical attempts,Pass,Pass
+35,RG12 moderation and release roll back on audit failure,Pass,Pass
+36,CF01 FR10 marks stay hidden before release,Pass,Pass
+37,CF02 FR11 lecturer mark change creates audit record,Pass,Pass
+38,CF03 FR08 marks above maximum are rejected,Pass,Pass
+39,CF04 FR07 one partial late day deducts ten available marks,Pass,Pass
+40,CF05 FR05 submission records current date,Pass,Pass
+41,CF06 FR06 resubmission updates active attempt,Pass,Pass
+42,CF07 FR08 written feedback column exists,Pass,Pass
+43,CF08 FR11 audit records identify the changed submission,Pass,Pass
+44,CF09 NFR02 stored hash identifies a recognised password KDF,Pass,Pass
+45,CF10 FR08 marking uses the designed MARKED state,Pass,Pass

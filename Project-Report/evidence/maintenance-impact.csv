@@ -1,0 +1,7 @@
+﻿Artefact affected,Required maintenance update,Verification or remaining condition
+SRS and use cases,Keep FR12 and UC16 consistent with individual extension rules.,Review deadline precedence and equality with the school.
+Database schema,Retain class override and student overrides without deleting prior academic history.,Repeated migration and failure rollback are tested.
+Service and repository code,"Resolve one effective deadline for display, submission and penalty calculations.",RG04 integrates deadline decisions with assessment.
+Class and component models,Show DeadlineRepository responsibilities and dependencies.,Addenda explain CR1; full original layering remains incomplete.
+Activity and sequence models,"Include authorisation, transaction, error and deadline-resolution paths.",Compare diagrams with the actual maintained service flow.
+User and deployment instructions,Explain class versus individual dates and safe data conversion.,Complete target-machine rehearsal and reviewed legacy mappings.

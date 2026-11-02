@@ -1,0 +1,10 @@
+﻿Boundary or partition,Expected outcome under the implemented policy
+Maximum 100 and raw mark −0.01,Reject the mark without changing the submission or audit history.
+Raw mark 0 or exactly 100,Accept either endpoint when the actor and lifecycle state are valid.
+Raw mark 100.01 or non-finite input,Reject before a persistent academic change is made.
+Submission exactly at effective deadline,Treat the first attempt as on time; a replacement requires strictly earlier time.
+One second late through 24 hours,Accept a first attempt; deduct 10% of available marks when marking.
+24 hours plus one second through 48 hours,Apply two started late periods; raw 80 of 100 becomes 60.
+48 hours plus one second through 72 hours,Apply three periods; raw 80 of 100 becomes 50.
+Beyond 72 hours,Accept the late first attempt and calculate a final mark of zero.
+Class date earlier than a longer individual date,Preserve the student accommodation and display the later individual deadline.

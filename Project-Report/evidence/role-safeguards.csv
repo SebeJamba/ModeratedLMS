@@ -1,0 +1,6 @@
+﻿Role,Demonstration task,Safeguard or release condition
+Administrator,"Create role accounts, allocate a lecturer, create a course and enrol synthetic students.",Use valid existing department identifiers; complete missing management functions before claiming FR02.
+Lecturer,"Create an assignment, extend its deadline and mark a submission with feedback and reason.","Ownership, valid timestamps, finite mark range and audit persistence must be checked."
+Head of Department,"Review department work, moderate with a reason and separately release approved results.",Foreign-department access and direct release from an invalid state must be denied.
+Student,"Inspect effective deadlines, submit work, replace an eligible attempt and view released feedback.",Enrolment is required; pending results remain hidden and only the student’s own work is returned.
+IT or release responsibility,"Build the identified revision, copy data and referenced work, rehearse recovery.",Remove demonstration credential risks and retain a matching executable for the backed-up database.

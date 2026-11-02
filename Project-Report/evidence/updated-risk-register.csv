@@ -1,0 +1,8 @@
+﻿Risk,Original exposure,Response and current verification
+Scope creep,16,Use the SRS baseline; complete Must administration and assignment metadata before adding unrelated features.
+Design rework,15,"Compare design diagrams, actual schema and source; repository separation remains incomplete."
+SQLite resource errors,12,RAII and checked statements support cleanup; injected failures verify rollback in new operations.
+Individual workload,12,"Use small reviewable tasks, genuine commits and backups; no independent team review is assumed."
+Hardware failure,10,Offline demonstration works locally; target-machine recovery and a usable external backup remain to be rehearsed.
+Coverage shortfall,9,Retain raw gcov data and its denominator; the current application-layer result is 79.52%.
+Password integration,8,Recognised BCrypt PBKDF2 replaces new weak hashes; review demonstration credentials and remaining legacy accounts.

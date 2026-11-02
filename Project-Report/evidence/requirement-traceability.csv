@@ -1,0 +1,9 @@
+﻿Requirement area,Design or source relationship,Current evidence and limit
+FR01 authentication,User roles and Security operations,Password correction and reference tests pass; operational credential review remains.
+FR02 administration,"Users, Departments, Courses and Enrollments",Creation and course prerequisites exist; update/deactivation and complete department management remain open.
+FR03 assignments,Assignment fields and lecturer creation,Course-linked assignments exist; the required description field remains incomplete.
+FR04 and FR12 deadlines,DeadlineRepository and CR1 addenda,"Individual/class precedence, ownership, future enrolment and rollback are exercised."
+FR05 to FR08 assessment,AssessmentService and penalty Strategy,"Clock, active attempt, penalties, range checks and released feedback are tested."
+FR09 to FR11 governance,State transitions and audit relationships,"Department checks, separate release and transactional audit regressions pass."
+NFR01 performance,Login with 800 stored students,Target remains unmeasured; no timing value is asserted.
+NFR05 maintainability,Tests and application core,Measured coverage exceeds 70%; full original repository-interface separation is still incomplete.

@@ -1,0 +1,5 @@
+﻿Requirement,Evidence or implementation relationship,Unresolved qualification
+NFR02 security,CF09 and RG09; Security.cpp PBKDF2 and legacy upgrade,Unmigrated accounts and demonstration credentials require review.
+NFR03 parameterized values,Prepared statements in maintained service/repository operations,Full original DAL separation and legacy-path review remain.
+NFR04 offline operation,Synthetic console workflow with local SQLite storage,Concurrent network operation is not demonstrated.
+NFR06 robustness,"RG08, transaction failures and checked new operations",Legacy administration handling is only partially hardened.
