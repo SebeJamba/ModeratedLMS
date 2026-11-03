@@ -1,5 +1,7 @@
 # Moderated LMS
 
+Link to the Viva Presentation is: https://drive.google.com/file/d/1k6uveUk55TOI3FpE_p_5pvgXUjtDEXFh/view?usp=drive_link
+
 The current phases-5-to-8 branch fixes the ten baseline conformance failures. Baseline v1.0 and v1.1 tags are preserved as historical snapshots; they have not been moved.
 
 ## Build and test on Windows
